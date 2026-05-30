@@ -1,0 +1,6 @@
+{
+  "name": "Interview Intelligence Platform",
+  "description": "An enterprise-grade AI-powered interview orchestration system featuring adaptive personas, real-time feedback, malpractice monitoring, and explainable AI evaluations.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
